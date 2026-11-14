@@ -75,16 +75,3 @@ Olá! Meu nome é Ketlyn. Sou formada em gestão financeira e técnica em Design
 <br/>
 <br/>
 
-
-
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=KetyRM&theme=ocean_dark&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
-
-
