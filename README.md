@@ -1,8 +1,7 @@
 # 👩🏻‍💻 Ketlyn Rodrigues
 
-**`Desenvolvedora Full Stack com Foco em Tech Analyst`**
 
-Olá! Meu nome é Ketlyn Rodrigues de Miranda e sou de São Paulo. Sou formada como Técnica em Design Gráfico e atualmente estou cursando Administração na Univesp, além de finalizar um Tecnólogo em Gestão Financeira. Sou apaixonada por aprender coisas novas e explorar tecnologias, com interesse em bancos de dados, análise de dados, desenvolvimento de sistemas e soluções digitais. Estou sempre buscando crescer como profissional e aplicar conhecimento de forma prática em projetos desafiadores.
+Olá! Meu nome é Ketlyn. Sou formada em gestão financeira e técnica em Design Gráfico e  e atualmente estou cursando Administração na Univesp. Sou apaixonada por aprender coisas novas e explorar tecnologias, com interesse em bancos de dados, análise de dados, desenvolvimento de sistemas e soluções digitais que envolvam UI e UX. Estou sem buscar de crescer como profissional e aplicar conhecimento de forma prática em projetos desafiadores.
 
 ---
 
